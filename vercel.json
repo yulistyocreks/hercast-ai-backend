@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/chat", "destination": "/api/chat" },
+    { "source": "/status", "destination": "/api/health" },
+    { "source": "/health", "destination": "/api/health" }
+  ],
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 10
+    }
+  }
+}
